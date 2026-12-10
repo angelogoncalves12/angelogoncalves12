@@ -80,24 +80,24 @@
 </div>
 
 ---
-
 ### ⚡ Skill Tree & Module Ranks
 
-| Status / Carga | Módulo / Tecnologia | Contexto de Processamento |
+| Nível / Status | Módulo / Tecnologia | Contexto de Processamento |
 | :---: | :--- | :--- |
-| ![100%](https://progress-bar.xyz/100/?title=RANK%20S&width=135&color=00F0FF&suffix=%25) | **Linux (Fedora, Arch-based, Debian/Ubuntu)** | Administração, Customização Avançada & Ambiente Dev |
-| ![100%](https://progress-bar.xyz/100/?title=RANK%20S&width=135&color=00F0FF&suffix=%25) | **Windows (10/11, VMs & Debloat)** | Otimização Profunda, Virtualização & Suporte |
-| ![80%](https://progress-bar.xyz/80/?title=RANK%20A&width=135&color=2EA043&suffix=%25) | **Linguagem C** | Base Acadêmica Sólida, Ponteiros & Algoritmos |
-| ![80%](https://progress-bar.xyz/80/?title=RANK%20A&width=135&color=2EA043&suffix=%25) | **Redes & Infraestrutura (Cisco)** | Cisco NetAcad & Protocolos de Rede |
-| ![80%](https://progress-bar.xyz/80/?title=RANK%20A&width=135&color=2EA043&suffix=%25) | **Git & GitHub** | Versionamento, Merge de Históricos & Portfólio |
-| ![65%](https://progress-bar.xyz/65/?title=RANK%20B&width=135&color=1F6FEB&suffix=%25) | **Python & Dados (SQLite / Pandas)** | Persistência Relacional, JSON, GUI & Integração com LLMs |
-| ![60%](https://progress-bar.xyz/60/?title=RANK%20B&width=135&color=1F6FEB&suffix=%25) | **AWS & Cloud Computing** | Liderança de Comunidade (SBG) & Arquitetura Cloud |
-| ![55%](https://progress-bar.xyz/55/?title=RANK%20B&width=135&color=D29922&suffix=%25) | **Java & Integração de APIs** | Fundamentos, POO & Consumo de APIs REST |
-| ![55%](https://progress-bar.xyz/55/?title=RANK%20B&width=135&color=D29922&suffix=%25) | **Cybersecurity** | Certificações Cisco & Fundamentos de Defesa |
-| ![45%](https://progress-bar.xyz/45/?title=RANK%20C&width=135&color=DB6D28&suffix=%25) | **JavaScript, Node.js & Web** | HTML5, CSS3, ES6+ & APIs Back-end |
+| ![Mastered](https://img.shields.io/badge/RANK_S-EXPERT-00F0FF?style=flat-square&labelColor=0A192F) | **Linux (Fedora, Arch-based, Debian/Ubuntu)** | Administração, Customização Avançada & Ambiente Dev |
+| ![Mastered](https://img.shields.io/badge/RANK_S-EXPERT-00F0FF?style=flat-square&labelColor=0A192F) | **Windows (10/11, VMs & Debloat)** | Otimização Profunda, Virtualização & Suporte |
+| ![Advanced](https://img.shields.io/badge/RANK_A-ADVANCED-0077B6?style=flat-square&labelColor=0A192F) | **Linguagem C** | Base Acadêmica Sólida, Ponteiros & Algoritmos |
+| ![Advanced](https://img.shields.io/badge/RANK_A-ADVANCED-0077B6?style=flat-square&labelColor=0A192F) | **Redes & Infraestrutura (Cisco)** | Cisco NetAcad & Protocolos de Rede |
+| ![Advanced](https://img.shields.io/badge/RANK_A-ADVANCED-0077B6?style=flat-square&labelColor=0A192F) | **Git & GitHub** | Versionamento, Merge de Históricos & Portfólio |
+| ![Practical](https://img.shields.io/badge/RANK_B-PRACTICAL-38BDF8?style=flat-square&labelColor=0A192F) | **Python & Dados (Pandas / GUI)** | Automação, Interfaces Desktop & Manipulação de Dados |
+| ![Practical](https://img.shields.io/badge/RANK_B-PRACTICAL-38BDF8?style=flat-square&labelColor=0A192F) | **IA Aplicada & Integração de LLMs** | Consumo de APIs (Groq / OpenAI SDK) & Processamento de Texto |
+| ![Practical](https://img.shields.io/badge/RANK_B-PRACTICAL-38BDF8?style=flat-square&labelColor=0A192F) | **AWS & Cloud Computing** | Liderança de Comunidade (SBG) & Arquitetura Cloud |
+| ![Practical](https://img.shields.io/badge/RANK_B-PRACTICAL-38BDF8?style=flat-square&labelColor=0A192F) | **Java & Integração de APIs** | Fundamentos, POO & Consumo de APIs REST |
+| ![Practical](https://img.shields.io/badge/RANK_B-PRACTICAL-38BDF8?style=flat-square&labelColor=0A192F) | **Bancos de Dados (SQLite & Redis)** | Persistência Relacional, JSON & Cache/REST em Nuvem |
+| ![Practical](https://img.shields.io/badge/RANK_B-PRACTICAL-38BDF8?style=flat-square&labelColor=0A192F) | **Cybersecurity** | Certificações Cisco & Fundamentos de Defesa |
+| ![Building](https://img.shields.io/badge/RANK_C-BUILDING-64748B?style=flat-square&labelColor=0A192F) | **JavaScript, Node.js & APIs Web** | ES6+, Express, REST APIs & Deploy (Vercel) |
 
 ---
-
 ### 🛠️ Tecnologias e Ferramentas
 
 <div align="center">
