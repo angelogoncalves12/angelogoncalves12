@@ -1,5 +1,8 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A192F,100:003B5C&height=200&section=header&text=ANGELO%20CLANGS&fontSize=46&fontColor=00F0FF&fontAlignY=42&animation=twinkling" alt="Banner Angelo Clangs" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A192F,100:003B5C&height=165&section=header&text=ANGELO%20CLANGS&fontSize=46&fontColor=ffffff&fontAlignY=45&animation=twinkling" alt="Banner Angelo Clangs" /><br>
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&height=35&lines=%3E_clangsdev;%3E_backend_%26_cloud_computing;%3E_cybersecurity_%26_networking;%3E_applied_ai_%26_data;%3E_aws_student_builder_leader" alt="Typing SVG" />
+  </a>
 </div>
 
 <div align="center">
