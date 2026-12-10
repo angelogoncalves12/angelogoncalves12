@@ -131,8 +131,3 @@
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/angelogoncalves12/angelogoncalves12/output/github-contribution-grid-snake.svg">
     <img alt="Animação da Cobrinha do GitHub" src="https://raw.githubusercontent.com/angelogoncalves12/angelogoncalves12/output/github-contribution-grid-snake.svg">
   </picture>
-</div>ffix=%25) | **Linux (Fedora, Arch-based, Debian/Ubuntu)** | Administração, Customização Avançada & Ambiente Dev |
-| ![100%](https://progress-bar.xyz/100/?title=RANK%20S&width=135&color=00F0FF&suffix=%25) | **Windows (10/11, VMs & Debloat)** | Otimização Profunda, Virtualização & Suporte |
-| ![80%](https://progress-bar.xyz/80/?title=RANK%20A&width=135&color=2EA043&suffix=%25) | **Linguagem C** | Base Acadêmica Sólida, Ponteiros & Algoritmos |
-| ![80%](https://progress-bar.xyz/80/?title=RANK%20A&width=135&color=2EA043&suffix=%25) | **Redes & Infraestrutura (Cisco)** | Cisco NetAcad & Protocolos de Rede |
-| ![80%](
