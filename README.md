@@ -23,9 +23,9 @@
 ### 👨‍💻 Sobre mim
 
 - 🎓 **Estudante de Análise e Desenvolvimento de Sistemas** no **Instituto Federal de Sergipe (IFS - Campus Aracaju)**, com foco em arquitetura Back-end, Cloud Computing e Infraestrutura.
-- ☁️ **AWS Student Builder Group Leader** (`AWS SBG at IFS`) e **Alumni DIO Campus Expert**, com experiência na organização de eventos técnicos e comunidades de tecnologia.
+- ☁️ **AWS Student Builder Group Leader** (`AWS SBG - IFS Campus Aracaju`) e **Alumni DIO Campus Expert**, com experiência na organização de eventos técnicos e comunidades de tecnologia.
 - 🔐 Entusiasta de **Cybersecurity**, redes de computadores e integração de **Inteligência Artificial** em aplicações práticas.
-- 🎲 Fora do terminal: mestrando sessões de RPG de mesa (*Tormenta D20*), mergulhando na literatura brasileira/russa ou produzindo música.
+- 🎲 Fora do terminal: mestrando sessões de RPG de mesa, mergulhando na literatura brasileira/russa ou produzindo música.
 
 ---
 
