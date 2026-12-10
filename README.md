@@ -61,17 +61,16 @@
 | **[🐍 Python Core to Database](https://github.com/angelogoncalves12/python-core-to-database)** | Estruturas de dados, manipulação de arquivos (JSON/TXT) e persistência relacional | `Python` `SQLite` `JSON` |
 
 ---
-
 ### 🎮 SYSTEM STATUS // OVERALL PLAYER RANK
 
 <div align="center">
   <table width="100%">
     <tr>
-      <td align="center" width="25%">
-        <img src="https://progress-bar.xyz/90/?title=CORE&width=140&color=00F0FF&suffix=%25" alt="Core Rank S" /><br>
+      <td align="center" width="28%">
+        <img src="https://img.shields.io/badge/CORE_STATUS-ONLINE-1D4ED8?style=for-the-badge&labelColor=0A192F" alt="Core Status Online" /><br><br>
         <code>[RANK A+ → S]</code>
       </td>
-      <td width="75%">
+      <td width="72%">
         <strong>OVERALL RATING: RANK A+ (Evolving to S)</strong><br>
         <em>Status do Sistema: Núcleo operando com alto rendimento em sistemas operacionais, redes e lógica estruturada. Módulos de Cloud (AWS), Back-end (Java/Node.js) e IA Aplicada em expansão ativa.</em>
       </td>
@@ -80,24 +79,25 @@
 </div>
 
 ---
+
 ### ⚡ Skill Tree & Module Ranks
 
 | Nível / Status | Módulo / Tecnologia | Contexto de Processamento |
 | :---: | :--- | :--- |
-| ![Mastered](https://img.shields.io/badge/RANK_S-EXPERT-00F0FF?style=flat-square&labelColor=0A192F) | **Linux (Fedora, Arch-based, Debian/Ubuntu)** | Administração, Customização Avançada & Ambiente Dev |
-| ![Mastered](https://img.shields.io/badge/RANK_S-EXPERT-00F0FF?style=flat-square&labelColor=0A192F) | **Windows (10/11, VMs & Debloat)** | Otimização Profunda, Virtualização & Suporte |
-| ![Advanced](https://img.shields.io/badge/RANK_A-ADVANCED-0077B6?style=flat-square&labelColor=0A192F) | **Linguagem C** | Base Acadêmica Sólida, Ponteiros & Algoritmos |
-| ![Advanced](https://img.shields.io/badge/RANK_A-ADVANCED-0077B6?style=flat-square&labelColor=0A192F) | **Redes & Infraestrutura (Cisco)** | Cisco NetAcad & Protocolos de Rede |
-| ![Advanced](https://img.shields.io/badge/RANK_A-ADVANCED-0077B6?style=flat-square&labelColor=0A192F) | **Git & GitHub** | Versionamento, Merge de Históricos & Portfólio |
-| ![Practical](https://img.shields.io/badge/RANK_B-PRACTICAL-38BDF8?style=flat-square&labelColor=0A192F) | **Python & Dados (Pandas / GUI)** | Automação, Interfaces Desktop & Manipulação de Dados |
-| ![Practical](https://img.shields.io/badge/RANK_B-PRACTICAL-38BDF8?style=flat-square&labelColor=0A192F) | **IA Aplicada & Integração de LLMs** | Consumo de APIs (Groq / OpenAI SDK) & Processamento de Texto |
-| ![Practical](https://img.shields.io/badge/RANK_B-PRACTICAL-38BDF8?style=flat-square&labelColor=0A192F) | **AWS & Cloud Computing** | Liderança de Comunidade (SBG) & Arquitetura Cloud |
-| ![Practical](https://img.shields.io/badge/RANK_B-PRACTICAL-38BDF8?style=flat-square&labelColor=0A192F) | **Java & Integração de APIs** | Fundamentos, POO & Consumo de APIs REST |
-| ![Practical](https://img.shields.io/badge/RANK_B-PRACTICAL-38BDF8?style=flat-square&labelColor=0A192F) | **Bancos de Dados (SQLite & Redis)** | Persistência Relacional, JSON & Cache/REST em Nuvem |
-| ![Practical](https://img.shields.io/badge/RANK_B-PRACTICAL-38BDF8?style=flat-square&labelColor=0A192F) | **Cybersecurity** | Certificações Cisco & Fundamentos de Defesa |
-| ![Building](https://img.shields.io/badge/RANK_C-BUILDING-64748B?style=flat-square&labelColor=0A192F) | **JavaScript, Node.js & APIs Web** | ES6+, Express, REST APIs & Deploy (Vercel) |
-
+| ![Mastered](https://img.shields.io/badge/RANK_S-EXPERT-1D4ED8?style=flat-square&labelColor=0A192F) | **Linux (Fedora, Arch-based, Debian/Ubuntu)** | Administração, Customização Avançada & Ambiente Dev |
+| ![Mastered](https://img.shields.io/badge/RANK_S-EXPERT-1D4ED8?style=flat-square&labelColor=0A192F) | **Windows (10/11, VMs & Debloat)** | Otimização Profunda, Virtualização & Suporte |
+| ![Advanced](https://img.shields.io/badge/RANK_A-ADVANCED-0369A1?style=flat-square&labelColor=0A192F) | **Linguagem C** | Base Acadêmica Sólida, Ponteiros & Algoritmos |
+| ![Advanced](https://img.shields.io/badge/RANK_A-ADVANCED-0369A1?style=flat-square&labelColor=0A192F) | **Redes & Infraestrutura (Cisco)** | Cisco NetAcad & Protocolos de Rede |
+| ![Advanced](https://img.shields.io/badge/RANK_A-ADVANCED-0369A1?style=flat-square&labelColor=0A192F) | **Git & GitHub** | Versionamento, Merge de Históricos & Portfólio |
+| ![Practical](https://img.shields.io/badge/RANK_B-PRACTICAL-1E3A8A?style=flat-square&labelColor=0A192F) | **Python & Dados (Pandas / GUI)** | Automação, Interfaces Desktop & Manipulação de Dados |
+| ![Practical](https://img.shields.io/badge/RANK_B-PRACTICAL-1E3A8A?style=flat-square&labelColor=0A192F) | **IA Aplicada & Integração de LLMs** | Consumo de APIs (Groq / OpenAI SDK) & Processamento de Texto |
+| ![Practical](https://img.shields.io/badge/RANK_B-PRACTICAL-1E3A8A?style=flat-square&labelColor=0A192F) | **AWS & Cloud Computing** | Liderança de Comunidade (SBG) & Arquitetura Cloud |
+| ![Practical](https://img.shields.io/badge/RANK_B-PRACTICAL-1E3A8A?style=flat-square&labelColor=0A192F) | **Java & Integração de APIs** | Fundamentos, POO & Consumo de APIs REST |
+| ![Practical](https://img.shields.io/badge/RANK_B-PRACTICAL-1E3A8A?style=flat-square&labelColor=0A192F) | **Bancos de Dados (SQLite & Redis)** | Persistência Relacional, JSON & Cache/REST em Nuvem |
+| ![Practical](https://img.shields.io/badge/RANK_B-PRACTICAL-1E3A8A?style=flat-square&labelColor=0A192F) | **Cybersecurity** | Certificações Cisco & Fundamentos de Defesa |
+| ![Building](https://img.shields.io/badge/RANK_C-BUILDING-334155?style=flat-square&labelColor=0A192F) | **JavaScript, Node.js & APIs Web** | ES6+, Express, REST APIs & Deploy (Vercel) |
 ---
+
 ### 🛠️ Tecnologias e Ferramentas
 
 <div align="center">
