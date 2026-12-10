@@ -1,9 +1,11 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0A192F&height=180&section=header&text=ANGELO%20GONÇALVES&fontSize=42&fontColor=ffffff&fontAlignY=50" alt="Banner Azul" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0A192F&height=200&section=header&text=ANGELO%20GONÇALVES&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=STUDENT%20OF%20SYSTEM%20ANALYSIS%20AND%20DEVELOPMENT&descAlignY=60&descSize=15&animation=fadeIn" alt="Banner Azul" />
 </div>
 
 <div align="center">
-  <h3><code>STUDENT OF SYSTEMS ANALYSIS AND DEVELOPMENT @ IFS</code></h3>
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=24&pause=1000&color=00F0FF&center=true&vCenter=true&width=650&lines=%3E_clangsdev;%3E_backend_%26_cloud_computing;%3E_cybersecurity_%26_networking;%3E_applied_ai_%26_data;%3E_aws_student_builder_leader" alt="Typing SVG" />
+  </a>
 </div>
 
 <div align="center">
